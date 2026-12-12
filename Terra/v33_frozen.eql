@@ -1,0 +1,11 @@
+      Ion:  no
+     Cond:  yes
+  Exhaust:  yes
+   Subst1:  C7.075H10.65O0.223N0.063[-310] - 0.12
+   Subst2:  NH4ClO4[-2510] - 0.62
+   Subst3:  Al[0] - 0.18
+   Subst4:  C4H8N8O8[250] - 0.08
+    P1cam:  p= 4 МПа
+    P2cam:  I= -1573.4 кДж/кг
+     Ausg:  p(a)= 0.1 МПа
+    Model:  замор.
